@@ -38,9 +38,8 @@ This project analyzes job applications throughout 2023 to find which months had 
 | November | 2,508 |
 | December | 2,642 |
 
-#### 2. Dashboard Screenshots
-- `raw_data_preview.png` - Raw data sample
-- `summary_chart.png` - Monthly trend chart
+#### 2. Dashboard Screenshot
+- ![Monthly Trend Chart](Screenshot%202026-09-10%20193055.png)
 
 ### 👤 Author
 Vinay - MBA Data Analytics | Aspiring Data Analyst
