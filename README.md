@@ -1,17 +1,17 @@
 # data-analytics-projects
-My Data Analytics projects - SQL, Excel, Power BI | MBA
-Project 1: Repeat Customer Analysis - Power BI
-Analyzed 2K+ orders to understand why customers come back.
-Key Metrics:
-Total Sales: ₹2.18M
-Total Orders: 2K
-Repeat Rate: 30.15%
-AOV: ₹1,037
-Key Insights:Nykaa Fashion has highest repeat rate at 39.65%
-Nykaa Man has highest CAC at ₹423.73
-Welcome Offer users showed higher repeat behaviour
-Tools Used: Power BI | Power Query | DAX | Excel
-Dashboard Preview:
-Dashboard
-Files:Repeat-Customer-Dashboard.pbix - Open in Power BI Desktop
-Project 2: Data-Analytics-job-2023See folder Data-Analytics-job-2023 for details.
+
+My Data Analytics projects - SQL, Excel, Power BI
+
+## Projects
+
+### 01-SQL
+Learning SQL from scratch using Parks and Recreation dataset.
+- SELECT, WHERE, ORDER BY, GROUP BY
+- See folder: [01-SQL](./01-SQL)
+
+### 02-Power-BI
+Repeat Customer Analysis - Analyzed 2K+ orders, Repeat Rate 30.15%, Total Sales ₹2.18M
+- See folder: [02-Power-BI](./02-Power-BI) - (coming soon, file will be moved)
+
+### 03-Excel
+Data Analytics Job 2023 - See folder `Data-Analytics-job-2023`
