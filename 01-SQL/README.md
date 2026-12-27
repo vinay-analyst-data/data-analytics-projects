@@ -26,5 +26,4 @@ Learning SQL from scratch using MySQL Workbench.
 
 Files
 
-- sql-parks-and-recreation.sql - Day 1 practice queries
 - 02_SQL_Joins_Union_StringFunctions.sql - Day 2 practice queries
